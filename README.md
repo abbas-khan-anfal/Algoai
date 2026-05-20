@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Here’s a clean and professional **README.md** for your project:
 
-## Getting Started
+---
 
-First, run the development server:
+# 🤖 AlgoAI
+
+AlgoAI is a **Context-Aware RAG (Retrieval Augmented Generation) system** built for solving **Data Structures and Algorithms (DSA)** queries. It retrieves relevant context from a vector database and generates intelligent responses using LLMs. If no relevant context is found, it clearly responds that it has no information about the query.
+
+---
+
+## 🚀 Features
+
+* ⚡ Built with **Next.js**
+* 🧠 AI-powered responses using **OpenAI**
+* 📚 Retrieval system using **Pinecone Vector Database**
+* 🔗 RAG (Retrieval Augmented Generation) architecture
+* 🧾 Context-aware answering system
+* ❌ Graceful fallback when context is not found
+* 🗂️ State management with **Zustand**
+* 🧩 Modular and scalable architecture
+
+---
+
+## 🏗️ Tech Stack
+
+* **Frontend / Framework:** Next.js
+* **AI Models:** OpenAI API
+* **Vector Database:** Pinecone
+* **AI Orchestration:** LangChain
+* **State Management:** Zustand
+* **Backend Logic:** Next.js API routes
+
+---
+
+## 🧠 How It Works
+
+1. User asks a DSA-related question
+2. Query is embedded using OpenAI embeddings
+3. Pinecone performs **similarity search**
+4. Best matching context is retrieved
+5. LangChain combines context + query
+6. LLM generates final response
+7. If no relevant match is found:
+
+   > "I have no context about this problem."
+
+---
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/abbas-khan-anfal/algoai.git
+cd algoai
+npm install
+```
+
+---
+
+## 🔐 Environment Variables
+
+Create a `.env.local` file in the root:
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+PINECONE_API_KEY=your_pinecone_api_key
+PINECONE_INDEX=your_pinecone_index_name
+PINECONE_ENVIRONMENT=your_pinecone_environment
+```
+
+---
+
+## ▶️ Running the App
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧩 Project Architecture
 
-To learn more about Next.js, take a look at the following resources:
+```
+/app
+/components
+/src
+  ├── scripts/ingest.js (data ingestion)
+  ├── app/chat/page.jsx (chat ui page)
+  ├── app/api/ai/route.js (ai response api (RAG Pipeline))
+  ├── store (zustand store)
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧪 RAG Behavior
 
-## Deploy on Vercel
+* ✔️ High relevance → AI answers using retrieved context
+* ✔️ Partial match → AI combines context + reasoning
+* ❌ No match → returns fallback message
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👨‍💻 Author
+
+Built by **Abbas Khan**
+Full Stack Developer | MERN | AI Enthusiast
+
+If this repository helps you, please consider giving it a ⭐ star — I would really appreciate it.
