@@ -1,7 +1,3 @@
-Here’s a clean and professional **README.md** for your project:
-
----
-
 # 🤖 AlgoAI
 
 AlgoAI is a **Context-Aware RAG (Retrieval Augmented Generation) system** built for solving **Data Structures and Algorithms (DSA)** queries. It retrieves relevant context from a vector database and generates intelligent responses using LLMs. If no relevant context is found, it clearly responds that it has no information about the query.
